@@ -225,7 +225,7 @@ html {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background-image: url('../assets/1.jpg');
+    background-image: url('assets/1.jpg');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
